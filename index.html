@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Eco Planet</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <img class="login"  src="/static/img/user-interface.png" alt="">
+  <div class="navbar-container">
+    <img src="/static/img/planet-earth.png" alt="Logo EcoPlanet" class="logo" />
+    <h1>EcoPlanet</h1>
+  </div>
+  <nav>
+    <ul>
+      <li><a href="#">Início</a></li>
+      <li><a href="#">Dicas</a></li>
+      <li><a href="#">Depoimentos</a></li>
+      <li><a href="#">Contato</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+  <!-- SEÇÃO INICIAL -->
+  <section class="intro-section">
+    <div class="intro-container">
+      <h2>Bem-vindo ao EcoPlanet</h2>
+      <p>Um espaço para quem quer viver de forma mais consciente e sustentável.</p>
+    </div>
+  </section>
+
+  <!-- SEÇÃO DE DICAS / CARDS -->
+  <section class="dicas-section">
+    <div class="cards-container">
+      <div class="card">
+        <h3>Dica 1</h3>
+        <p>Use sacolas reutilizáveis sempre que for às compras.</p>
+      </div>
+      <div class="card">
+        <h3>Dica 2</h3>
+        <p>Reduza o uso de plástico descartável no dia a dia.</p>
+      </div>
+      <div class="card">
+        <h3>Dica 3</h3>
+        <p>Composte resíduos orgânicos e aproveite como adubo natural.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <div class="container-login" style="display: none;" id="containerLogin">
+            <form>
+                <h2>Login</h2>
+                <label for="email">Email</label>
+                <img  class="user"  src="/static/img/user.png" alt="">
+                <input type="text" id="email" name="email" required
+                    placeholder="exemplo@email.com">
+
+                <label for="senha">Senha</label>
+                <img id="visivel" src="/static/img/visible.png" alt="">
+                <img id="escondido" src="/static/img/hidden.png" alt="" style="display: none;">
+                <input type="password" id="senha" name="senha" required
+                    placeholder="senha123">
+                <a href="#" id="linkEsqueceu">Esqueceu a senha?</a>
+                <button id="btnLogin" type="submit">Entrar</button>
+                <a href="#" id="linkCadastro" >Não possui uma conta? <span style="color: rgb(230, 162, 246);">Cadastre-se!</span></a>
+            </form>
+
+        </div>
+
+        <div class="container-cadastro" id="containerCadastro" style="display: none;">
+            <h2>Cadastrar</h2>
+            <form>
+                <label for="nome">Nome</label>
+                <img  class="user"  src="/static/img/user.png" alt="">
+                <input type="text" id="nome" name="nome" required
+                    placeholder="seu nome">
+
+                <label for="email">Email</label>
+                <img  class="user"  src="/static/img/user.png" alt="">
+                <input type="text" id="email-cadastro" name="email" required
+                    placeholder="exemplo@email.com">
+
+                <label for="senha">Senha</label>
+                <img id="visivel2" src="/static/img/visible.png" alt="">
+                <img id="escondido2" src="/static/img/hidden.png" alt="" style="display: none;">
+                <input type="password" id="senha-cadastro" name="senha" required
+                    placeholder="senha123">
+                <button id="btnCadastro" type="submit">Cadastrar</button>
+                <a href="#" id="linkVoltarCadastro" >Voltar</a>
+            </form>
+
+        </div>
+
+        <div class="container-esqueceu" id="containerEsqueceu" style="display: none;">
+
+            <form>
+                <h2>Recuperar senha</h2>
+                <label for="email">Email</label>
+                <img  class="user"  src="/static/img/user.png" alt="">
+                <input type="text" id="email-esqueceu" name="email" required
+                    placeholder="exemplo@email.com">
+                <button id="btnEsqueceu" type="submit">Enviar link de
+                    recuperação</button>
+                <a href="#" id="linkVoltarEsqueceu">Voltar</a>
+            </form>
+
+        </div>
+    <footer></footer>
+    <script src="/static/js/script.js"></script>
+    </body>
+</html>

@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #ffffff;
+}
+
+
+/* === NAVBAR === */
+.navbar {
+  position: relative;
+  margin: 20px auto 0;
+  border-radius: 100px;
+  width: 1000px;
+  height: 100px;
+  background-color: #013237;
+  padding: 0 40px; /* espaçamento horizontal interno */
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center; /* centraliza verticalmente */
+  justify-content: space-between; /* separa logo+texto do menu */
+}
+
+.login{
+    position: absolute;
+    width: 90px;
+    left: 1020px;
+    cursor: pointer;
+}
+
+.navbar-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo {
+  width: 40px;
+}
+
+.navbar-container h1 {
+  color: white;
+  font-size: 35px;
+  font-weight: 700;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 39px;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 25px;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #4ca771;
+  text-decoration: underline;
+}
+
+
+/* === INTRO SECTION === */
+.intro-section {
+  background-color: white;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.intro-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.intro-container h2 {
+  font-size: 48px;
+  color: #013237;
+  margin-bottom: 20px;
+}
+
+.intro-container p {
+  font-size: 20px;
+  color: #555;
+  margin-bottom: 40px;
+}
+
+.intro-image {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+/* === DICAS SECTION === */
+.dicas-section {
+  background-color: #C0E6BA;
+  padding: 80px 20px;
+}
+
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card {
+  background-color: white;
+  padding: 30px;
+  width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.card h3 {
+  color: #013237;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #555;
+  font-size: 16px;
+}
+
+
